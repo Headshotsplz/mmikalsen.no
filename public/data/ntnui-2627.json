@@ -1,11 +1,22 @@
 {
-  "updated": "2026-11-16T12:23:14.375Z",
+  "updated": "2026-11-22T12:14:10.535Z",
   "season": "26/27",
   "team": "NTNUI 2",
   "tournament": "1. divisjon",
   "table": [
     {
       "position": 1,
+      "team": "NTNUI 2",
+      "played": 8,
+      "won": 6,
+      "lost": 2,
+      "setsFor": 21,
+      "setsAgainst": 11,
+      "points": 17,
+      "us": true
+    },
+    {
+      "position": 2,
       "team": "Førde VBK 2",
       "played": 7,
       "won": 5,
@@ -16,29 +27,29 @@
       "us": false
     },
     {
-      "position": 2,
-      "team": "NTNUI 2",
+      "position": 3,
+      "team": "IL Jardar",
       "played": 7,
       "won": 5,
       "lost": 2,
-      "setsFor": 18,
-      "setsAgainst": 11,
-      "points": 14,
-      "us": true
-    },
-    {
-      "position": 3,
-      "team": "IL Jardar",
-      "played": 6,
-      "won": 5,
-      "lost": 1,
       "setsFor": 15,
-      "setsAgainst": 8,
+      "setsAgainst": 11,
       "points": 13,
       "us": false
     },
     {
       "position": 4,
+      "team": "TIF Viking 2",
+      "played": 8,
+      "won": 5,
+      "lost": 3,
+      "setsFor": 17,
+      "setsAgainst": 16,
+      "points": 13,
+      "us": false
+    },
+    {
+      "position": 5,
       "team": "Blindheim IL",
       "played": 5,
       "won": 4,
@@ -49,36 +60,25 @@
       "us": false
     },
     {
-      "position": 5,
-      "team": "TIF Viking 2",
+      "position": 6,
+      "team": "Vegårshei IL",
       "played": 7,
       "won": 4,
       "lost": 3,
       "setsFor": 14,
-      "setsAgainst": 14,
-      "points": 11,
-      "us": false
-    },
-    {
-      "position": 6,
-      "team": "Vegårshei IL",
-      "played": 6,
-      "won": 3,
-      "lost": 3,
-      "setsFor": 11,
       "setsAgainst": 13,
-      "points": 9,
+      "points": 12,
       "us": false
     },
     {
       "position": 7,
       "team": "KFUM Volda",
-      "played": 5,
+      "played": 6,
       "won": 2,
-      "lost": 3,
-      "setsFor": 11,
-      "setsAgainst": 11,
-      "points": 7,
+      "lost": 4,
+      "setsFor": 13,
+      "setsAgainst": 14,
+      "points": 8,
       "us": false
     },
     {
@@ -117,11 +117,11 @@
     {
       "position": 11,
       "team": "Oldenborg Idrætsselskab",
-      "played": 5,
+      "played": 6,
       "won": 0,
-      "lost": 5,
+      "lost": 6,
       "setsFor": 3,
-      "setsAgainst": 15,
+      "setsAgainst": 18,
       "points": 0,
       "us": false
     }
@@ -1010,12 +1010,98 @@
       "venue": "Dragvollhallen A",
       "home": true,
       "opponent": "IL Jardar",
-      "setsFor": null,
-      "setsAgainst": null,
-      "finished": false,
-      "sets": null,
-      "players": null,
-      "statsUrl": null
+      "setsFor": 3,
+      "setsAgainst": 0,
+      "finished": true,
+      "sets": [
+        [
+          27,
+          25
+        ],
+        [
+          25,
+          21
+        ],
+        [
+          25,
+          17
+        ]
+      ],
+      "players": [
+        {
+          "number": 1,
+          "name": "Therkelsen Einar",
+          "sets": 3,
+          "points": 15,
+          "attack": 12,
+          "block": 3,
+          "ace": 0
+        },
+        {
+          "number": 2,
+          "name": "Vestå Gustav",
+          "sets": 3,
+          "points": 11,
+          "attack": 10,
+          "block": 0,
+          "ace": 1
+        },
+        {
+          "number": 3,
+          "name": "Buset Eirik",
+          "sets": 3,
+          "points": 4,
+          "attack": 2,
+          "block": 2,
+          "ace": 0
+        },
+        {
+          "number": 4,
+          "name": "Gulsvik Lars Ågesen",
+          "sets": 3,
+          "points": 14,
+          "attack": 13,
+          "block": 0,
+          "ace": 1
+        },
+        {
+          "number": 5,
+          "name": "Yttervik Casper Strand",
+          "sets": 3,
+          "points": 7,
+          "attack": 2,
+          "block": 5,
+          "ace": 0
+        },
+        {
+          "number": 10,
+          "name": "Endresplass Joakim",
+          "sets": 2,
+          "points": 6,
+          "attack": 6,
+          "block": 0,
+          "ace": 0
+        },
+        {
+          "number": 14,
+          "name": "Overrein Erik Sung Nilsen",
+          "sets": 3,
+          "points": 0,
+          "attack": 0,
+          "block": 0,
+          "ace": 0
+        },
+        {
+          "number": 16,
+          "name": "Buttingsrud Madsen Amund",
+          "sets": 3,
+          "points": 5,
+          "attack": 2,
+          "block": 2,
+          "ace": 1
+        }
+      ],
+      "statsUrl": "https://nvbf-web.dataproject.com/MatchStatistics.aspx?mID=3408&ID=96&PID=153"
     },
     {
       "id": "8445084",
