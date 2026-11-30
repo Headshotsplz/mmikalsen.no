@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T12:54:08.991Z",
+  "updated": "2026-11-30T14:50:37.499Z",
   "season": "26/27",
   "team": "NTNUI 2",
   "tournament": "1. divisjon",
@@ -7,12 +7,12 @@
     {
       "position": 1,
       "team": "Førde VBK 2",
-      "played": 8,
-      "won": 6,
+      "played": 9,
+      "won": 7,
       "lost": 2,
-      "setsFor": 22,
-      "setsAgainst": 6,
-      "points": 20,
+      "setsFor": 25,
+      "setsAgainst": 7,
+      "points": 23,
       "us": false
     },
     {
@@ -73,11 +73,11 @@
     {
       "position": 7,
       "team": "KFUM Volda",
-      "played": 6,
+      "played": 7,
       "won": 2,
-      "lost": 4,
-      "setsFor": 13,
-      "setsAgainst": 14,
+      "lost": 5,
+      "setsFor": 14,
+      "setsAgainst": 17,
       "points": 8,
       "us": false
     },
