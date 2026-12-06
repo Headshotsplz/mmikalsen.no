@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:50:37.499Z",
+  "updated": "2026-12-06T12:50:32.497Z",
   "season": "26/27",
   "team": "NTNUI 2",
   "tournament": "1. divisjon",
@@ -7,12 +7,12 @@
     {
       "position": 1,
       "team": "Førde VBK 2",
-      "played": 9,
-      "won": 7,
+      "played": 10,
+      "won": 8,
       "lost": 2,
-      "setsFor": 25,
+      "setsFor": 28,
       "setsAgainst": 7,
-      "points": 23,
+      "points": 26,
       "us": false
     },
     {
@@ -39,6 +39,17 @@
     },
     {
       "position": 4,
+      "team": "Vegårshei IL",
+      "played": 8,
+      "won": 5,
+      "lost": 3,
+      "setsFor": 17,
+      "setsAgainst": 13,
+      "points": 15,
+      "us": false
+    },
+    {
+      "position": 5,
       "team": "IL Jardar",
       "played": 8,
       "won": 5,
@@ -49,24 +60,13 @@
       "us": false
     },
     {
-      "position": 5,
+      "position": 6,
       "team": "Blindheim IL",
       "played": 6,
       "won": 4,
       "lost": 2,
       "setsFor": 13,
       "setsAgainst": 9,
-      "points": 12,
-      "us": false
-    },
-    {
-      "position": 6,
-      "team": "Vegårshei IL",
-      "played": 7,
-      "won": 4,
-      "lost": 3,
-      "setsFor": 14,
-      "setsAgainst": 13,
       "points": 12,
       "us": false
     },
@@ -95,11 +95,11 @@
     {
       "position": 9,
       "team": "OSI",
-      "played": 4,
+      "played": 5,
       "won": 2,
-      "lost": 2,
+      "lost": 3,
       "setsFor": 8,
-      "setsAgainst": 9,
+      "setsAgainst": 12,
       "points": 6,
       "us": false
     },
@@ -117,11 +117,11 @@
     {
       "position": 11,
       "team": "Oldenborg Idrætsselskab",
-      "played": 7,
+      "played": 8,
       "won": 0,
-      "lost": 7,
+      "lost": 8,
       "setsFor": 3,
-      "setsAgainst": 21,
+      "setsAgainst": 24,
       "points": 0,
       "us": false
     }
