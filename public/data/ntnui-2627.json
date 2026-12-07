@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:50:32.497Z",
+  "updated": "2026-12-07T14:35:52.796Z",
   "season": "26/27",
   "team": "NTNUI 2",
   "tournament": "1. divisjon",
@@ -17,6 +17,17 @@
     },
     {
       "position": 2,
+      "team": "TIF Viking 2",
+      "played": 10,
+      "won": 7,
+      "lost": 3,
+      "setsFor": 23,
+      "setsAgainst": 16,
+      "points": 19,
+      "us": false
+    },
+    {
+      "position": 3,
       "team": "NTNUI 2",
       "played": 8,
       "won": 6,
@@ -25,17 +36,6 @@
       "setsAgainst": 11,
       "points": 17,
       "us": true
-    },
-    {
-      "position": 3,
-      "team": "TIF Viking 2",
-      "played": 9,
-      "won": 6,
-      "lost": 3,
-      "setsFor": 20,
-      "setsAgainst": 16,
-      "points": 16,
-      "us": false
     },
     {
       "position": 4,
@@ -50,6 +50,17 @@
     },
     {
       "position": 5,
+      "team": "Blindheim IL",
+      "played": 7,
+      "won": 5,
+      "lost": 2,
+      "setsFor": 16,
+      "setsAgainst": 11,
+      "points": 14,
+      "us": false
+    },
+    {
+      "position": 6,
       "team": "IL Jardar",
       "played": 8,
       "won": 5,
@@ -60,25 +71,14 @@
       "us": false
     },
     {
-      "position": 6,
-      "team": "Blindheim IL",
-      "played": 6,
-      "won": 4,
-      "lost": 2,
-      "setsFor": 13,
-      "setsAgainst": 9,
-      "points": 12,
-      "us": false
-    },
-    {
       "position": 7,
       "team": "KFUM Volda",
-      "played": 7,
+      "played": 8,
       "won": 2,
-      "lost": 5,
-      "setsFor": 14,
-      "setsAgainst": 17,
-      "points": 8,
+      "lost": 6,
+      "setsFor": 16,
+      "setsAgainst": 20,
+      "points": 9,
       "us": false
     },
     {
@@ -117,11 +117,11 @@
     {
       "position": 11,
       "team": "Oldenborg Idrætsselskab",
-      "played": 8,
+      "played": 9,
       "won": 0,
-      "lost": 8,
+      "lost": 9,
       "setsFor": 3,
-      "setsAgainst": 24,
+      "setsAgainst": 27,
       "points": 0,
       "us": false
     }
