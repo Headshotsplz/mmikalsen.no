@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:35:52.796Z",
+  "updated": "2026-12-12T19:13:09.215Z",
   "season": "26/27",
   "team": "NTNUI 2",
   "tournament": "1. divisjon",
@@ -7,12 +7,12 @@
     {
       "position": 1,
       "team": "Førde VBK 2",
-      "played": 10,
-      "won": 8,
+      "played": 11,
+      "won": 9,
       "lost": 2,
-      "setsFor": 28,
+      "setsFor": 31,
       "setsAgainst": 7,
-      "points": 26,
+      "points": 29,
       "us": false
     },
     {
@@ -40,27 +40,16 @@
     {
       "position": 4,
       "team": "Vegårshei IL",
-      "played": 8,
-      "won": 5,
+      "played": 9,
+      "won": 6,
       "lost": 3,
-      "setsFor": 17,
-      "setsAgainst": 13,
-      "points": 15,
+      "setsFor": 20,
+      "setsAgainst": 15,
+      "points": 17,
       "us": false
     },
     {
       "position": 5,
-      "team": "Blindheim IL",
-      "played": 7,
-      "won": 5,
-      "lost": 2,
-      "setsFor": 16,
-      "setsAgainst": 11,
-      "points": 14,
-      "us": false
-    },
-    {
-      "position": 6,
       "team": "IL Jardar",
       "played": 8,
       "won": 5,
@@ -71,14 +60,25 @@
       "us": false
     },
     {
+      "position": 6,
+      "team": "Blindheim IL",
+      "played": 8,
+      "won": 5,
+      "lost": 3,
+      "setsFor": 16,
+      "setsAgainst": 14,
+      "points": 14,
+      "us": false
+    },
+    {
       "position": 7,
       "team": "KFUM Volda",
-      "played": 8,
-      "won": 2,
+      "played": 9,
+      "won": 3,
       "lost": 6,
-      "setsFor": 16,
-      "setsAgainst": 20,
-      "points": 9,
+      "setsFor": 19,
+      "setsAgainst": 21,
+      "points": 12,
       "us": false
     },
     {
@@ -95,23 +95,23 @@
     {
       "position": 9,
       "team": "OSI",
-      "played": 5,
+      "played": 6,
       "won": 2,
-      "lost": 3,
-      "setsFor": 8,
-      "setsAgainst": 12,
+      "lost": 4,
+      "setsFor": 9,
+      "setsAgainst": 15,
       "points": 6,
       "us": false
     },
     {
       "position": 10,
       "team": "ToppVolley Norge 2",
-      "played": 4,
+      "played": 5,
       "won": 1,
-      "lost": 3,
-      "setsFor": 4,
-      "setsAgainst": 11,
-      "points": 2,
+      "lost": 4,
+      "setsFor": 6,
+      "setsAgainst": 14,
+      "points": 3,
       "us": false
     },
     {
