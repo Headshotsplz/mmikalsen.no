@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:13:09.215Z",
+  "updated": "2026-12-13T18:47:21.691Z",
   "season": "26/27",
   "team": "NTNUI 2",
   "tournament": "1. divisjon",
@@ -18,11 +18,11 @@
     {
       "position": 2,
       "team": "TIF Viking 2",
-      "played": 10,
+      "played": 11,
       "won": 7,
-      "lost": 3,
+      "lost": 4,
       "setsFor": 23,
-      "setsAgainst": 16,
+      "setsAgainst": 19,
       "points": 19,
       "us": false
     },
@@ -39,6 +39,17 @@
     },
     {
       "position": 4,
+      "team": "IL Jardar",
+      "played": 9,
+      "won": 6,
+      "lost": 3,
+      "setsFor": 20,
+      "setsAgainst": 14,
+      "points": 17,
+      "us": false
+    },
+    {
+      "position": 5,
       "team": "Vegårshei IL",
       "played": 9,
       "won": 6,
@@ -49,36 +60,25 @@
       "us": false
     },
     {
-      "position": 5,
-      "team": "IL Jardar",
-      "played": 8,
-      "won": 5,
-      "lost": 3,
-      "setsFor": 17,
-      "setsAgainst": 14,
-      "points": 14,
-      "us": false
-    },
-    {
       "position": 6,
       "team": "Blindheim IL",
-      "played": 8,
-      "won": 5,
+      "played": 9,
+      "won": 6,
       "lost": 3,
-      "setsFor": 16,
+      "setsFor": 19,
       "setsAgainst": 14,
-      "points": 14,
+      "points": 17,
       "us": false
     },
     {
       "position": 7,
       "team": "KFUM Volda",
-      "played": 9,
-      "won": 3,
+      "played": 10,
+      "won": 4,
       "lost": 6,
-      "setsFor": 19,
+      "setsFor": 22,
       "setsAgainst": 21,
-      "points": 12,
+      "points": 15,
       "us": false
     },
     {
@@ -106,22 +106,22 @@
     {
       "position": 10,
       "team": "ToppVolley Norge 2",
-      "played": 5,
+      "played": 6,
       "won": 1,
-      "lost": 4,
+      "lost": 5,
       "setsFor": 6,
-      "setsAgainst": 14,
+      "setsAgainst": 17,
       "points": 3,
       "us": false
     },
     {
       "position": 11,
       "team": "Oldenborg Idrætsselskab",
-      "played": 9,
+      "played": 10,
       "won": 0,
-      "lost": 9,
+      "lost": 10,
       "setsFor": 3,
-      "setsAgainst": 27,
+      "setsAgainst": 30,
       "points": 0,
       "us": false
     }
