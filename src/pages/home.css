@@ -1,0 +1,107 @@
+.portfolio {
+  --paper: #f6f9fd;
+  --card: white;
+  --ink: #10243c;
+  --copy: #475d75;
+  --blue: #096599;
+  --line: #d8e3ef;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.65;
+  @variant dark {
+    --paper: #091421;
+    --card: #101f31;
+    --ink: #f0f6ff;
+    --copy: #b2c5dd;
+    --blue: #78d4ff;
+    --line: #27394d;
+  }
+
+  .wrap { width: min(1120px, 89%); margin-inline: auto; }
+  .mast {
+    color: white;
+    background: radial-gradient(ellipse at 79% 54%, #153e60, transparent 47%), #09182b;
+  }
+  header { border-bottom: 1px solid #ffffff26; }
+  .wordmark { font-size: 1.65rem; font-weight: 850; letter-spacing: -.07em; margin-right: 4%; }
+  .wordmark span, h1 span, .mast .eyebrow, .mast a:hover { color: #73d5ff; }
+  .intro {
+    display: grid;
+    grid-template-columns: 1.85fr 1fr;
+    align-items: center;
+    gap: 5%;
+    padding-block: clamp(60px, 7vw, 104px);
+  }
+  .eyebrow { font: 600 .8rem/1.6 ui-monospace, monospace; letter-spacing: .09em; text-transform: uppercase; color: var(--blue); }
+  h1 { margin: 16px 0; font-size: clamp(3rem, 5.8vw, 5.1rem); letter-spacing: -.06em; font-weight: 750; line-height: 1.06; }
+  .role { font-size: clamp(1rem, 1.7vw, 1.4rem); color: #91dbff; font-weight: 500; }
+  .bio { margin-top: 20px; max-width: 56ch; font-size: 1.075rem; color: #c0cfe2; }
+  .download { display: inline-flex; align-items: center; gap: 9px; background: #80dbff; color: #071b30; padding: 12px 17px; border-radius: 8px; }
+  .download small { font-size: .65rem; opacity: .8; }
+  .download:hover { background: white; color: #071b30 !important; }
+  .orbit {
+    position: relative;
+    width: 94%;
+    aspect-ratio: 1;
+    justify-self: center;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 1px dashed #7cceff55;
+    background: repeating-radial-gradient(circle, transparent 0 11px, #90daff22 12px, transparent 13px);
+  }
+  .orbit::before, .orbit::after {
+    content: '';
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #7cdeff;
+    box-shadow: 0 0 16px #51cfff;
+  }
+  .orbit::before { top: 8.5%; left: 19%; }
+  .orbit::after { bottom: 8.5%; right: 19%; }
+  .orbit div { width: 82%; border-radius: 50%; border: 3px solid #a8dfff; overflow: hidden; }
+  .orbit img { transform: scale(1.18); }
+  main section { padding-block: 58px; border-bottom: 1px solid var(--line); }
+  h2, h3 { font-weight: 700; line-height: 1.22; letter-spacing: -.035em; }
+  h2 { font-size: clamp(1.8rem, 3vw, 2.3rem); }
+  main h2 { margin-bottom: 28px; }
+  h3 { font-size: 1.3rem; margin-top: 8px; }
+  main p { margin: 12px 0 20px; color: var(--copy); }
+  main a, summary { color: var(--blue); cursor: pointer; font-weight: 600; }
+  main a:hover, summary:hover { text-decoration: underline; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: clamp(22px, 3vw, 34px); }
+  .symbol { width: 44px; padding: 9px; border-radius: 12px; fill: none; stroke: var(--blue); stroke-width: 1.7; background: #30afff20; margin-bottom: 20px; }
+  .split, .sport { display: grid; grid-template-columns: 32% 1fr; gap: 6%; }
+  ol { border-left: 1px solid var(--line); padding-left: 26px; }
+  ol li { position: relative; padding-bottom: 14px; }
+  ol li::before { content: ''; position: absolute; left: -32px; top: 5px; width: 11px; height: 11px; border-radius: 50%; background: var(--blue); }
+  ol li:last-child, ol li:last-child p { margin-bottom: 0; padding-bottom: 0; }
+  .sport { align-items: center; }
+  .sport img { width: 100%; border-radius: 18px; max-height: 320px; object-fit: cover; object-position: center 30%; }
+  @media (max-width: 960px) {
+    nav { order: 3; width: 100%; }
+    .intro { grid-template-columns: 1.7fr 1fr; }
+  }
+  @media (max-width: 760px) {
+    .intro, .split, .sport { grid-template-columns: 1fr; gap: 0; }
+    .intro { padding-block: 30px 44px; }
+    .orbit { grid-row: 1; width: 178px; margin-bottom: 25px; }
+    h1 { font-size: 10vw; }
+    .bio { font-size: 1rem; }
+    .actions { gap: 14px; }
+    .download { width: 100%; justify-content: center; }
+    main section { padding-block: 36px; }
+    .sport img { margin-bottom: 24px; }
+    nav { column-gap: 16px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .intro { animation: enter-home .45s ease-out; }
+    article { transition: transform .2s; }
+    article:hover { transform: translateY(-3px); }
+  }
+}
+@keyframes enter-home {
+  from { opacity: 0; transform: translateY(8px); }
+}
