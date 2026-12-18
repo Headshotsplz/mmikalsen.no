@@ -105,3 +105,7 @@
 @keyframes enter-home {
   from { opacity: 0; transform: translateY(8px); }
 }
+
+@media (scripting: none) {
+  .portfolio header button { display: none; }
+}

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { applyTheme, getStoredTheme, storeTheme, type Theme } from '../theme';
 import type { Dict } from '../i18n';
 
@@ -6,7 +6,8 @@ const NEXT: Record<Theme, Theme> = { system: 'light', light: 'dark', dark: 'syst
 
 // Bytter mellom system → lyst → mørkt.
 export default function ThemeToggle({ t }: { t: Dict['theme'] }) {
-  const [theme, setTheme] = useState<Theme>(getStoredTheme);
+  const [theme, setTheme] = useState<Theme>('system');
+  useEffect(() => setTheme(getStoredTheme()), []);
 
   const toggle = () => {
     const next = NEXT[theme];

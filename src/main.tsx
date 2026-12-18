@@ -1,5 +1,5 @@
 import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
 import './index.css';
 import { getLang } from './i18n';
 import Home from './pages/Home';
@@ -17,5 +17,7 @@ if (root) {
     ntnui: <Ntnui lang={lang} />,
   };
   const page = pages[root.dataset.page as keyof typeof pages] ?? <Home lang={lang} />;
-  createRoot(root).render(<StrictMode>{page}</StrictMode>);
+  const app = <StrictMode>{page}</StrictMode>;
+  if (root.hasChildNodes()) hydrateRoot(root, app);
+  else createRoot(root).render(app);
 }
